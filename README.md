@@ -34,8 +34,9 @@ Para replicar este entorno localmente, ejecute los scripts en el siguiente orden
   1. Ejecutar el contenido de schema.sql
    2.  Ejecutar el contenido de seed.sql
    3.  Ejecutar el contenido de queries.sql
+ 
    JOINS complejos para unificar el comportamiento de compra de los clientes con el catálogo de productos.
-
+    Funciones de agregación (SUM, AVG, COUNT) para determinar ingresos totales y ticket promedio.
 
 Desarrollado por:
-unciones de agregación (SUM, AVG, COUNT) para determinar ingresos totales y ticket promedio.
+
